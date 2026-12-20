@@ -27,7 +27,7 @@ export function LandingHero() {
         <h1 className="text-headline-xl text-on-surface tracking-tight max-w-4xl font-extrabold sm:text-[48px] sm:leading-[58px]">
           당신의 아이디어를{" "}
           <span className="bg-gradient-to-r from-primary to-tertiary-container bg-clip-text text-transparent">
-            클라우드에
+            클라우드에!!!
           </span>
         </h1>
 
