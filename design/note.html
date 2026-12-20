@@ -1,0 +1,430 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-highest": "#d3e4fe", "on-tertiary-fixed-variant": "#004b73", "primary-container": "#2563eb", "inverse-primary": "#b4c5ff", "on-surface": "#0b1c30", "on-secondary-fixed": "#131b2e", "on-background": "#0b1c30", "surface-dim": "#cbdbf5", "tertiary-fixed": "#cce5ff", "on-primary-fixed-variant": "#003ea8", "surface-container-lowest": "#ffffff", "surface-container-low": "#eff4ff", "primary-fixed-dim": "#b4c5ff", "outline-variant": "#c3c6d7", "on-primary": "#ffffff", "on-secondary-container": "#5c647a", "on-tertiary-container": "#e7f2ff", "on-tertiary-fixed": "#001d31", "on-error": "#ffffff", "on-secondary": "#ffffff", "primary-fixed": "#dbe1ff", "on-primary-container": "#eeefff", "primary": "#004ac6", "surface-container": "#e5eeff", "on-tertiary": "#ffffff", "surface": "#f8f9ff", "tertiary-container": "#0073ae", "surface-tint": "#0053db", "tertiary-fixed-dim": "#93ccff", "background": "#f8f9ff", "secondary-container": "#dae2fd", "surface-container-high": "#dce9ff", "on-primary-fixed": "#00174b", "error-container": "#ffdad6", "secondary-fixed": "#dae2fd", "on-error-container": "#93000a", "on-surface-variant": "#434655", "outline": "#737686", "error": "#ba1a1a", "secondary-fixed-dim": "#bec6e0", "inverse-surface": "#213145", "secondary": "#565e74", "surface-bright": "#f8f9ff", "inverse-on-surface": "#eaf1ff", "tertiary": "#005a89", "on-secondary-fixed-variant": "#3f465c", "surface-variant": "#d3e4fe" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "0.75rem", "space-xs": "0.25rem", "space-lg": "1rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-2xl": "2.5rem", "margin": "1rem", "gutter": "1rem", "margin-desktop": "2rem", "space-xl": "1.5rem", "gutter-desktop": "1.5rem" }, fontFamily: { "headline-xl": ["Inter"], "body-sm": ["Inter"], "code-md": ["JetBrains Mono"], "headline-md": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "headline-lg-mobile": ["Inter"], "headline-sm": ["Inter"], "label-md": ["Inter"], "headline-xl-mobile": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"] }, fontSize: { "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "code-md": ["13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }] } } } }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 w-full px-margin-desktop flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-xl"><div class="flex items-center gap-space-md"><img alt="CloudNote Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDM37DHGIDcUTeq0wz_XCRnij9Nu_TdIV_iDCKDRCHnDcg_3-TefoBoGmJ-Jh8AtYIACb-a-eV7mSNXOYErJj34tpKi_0GbLt0mxx-FIsEI3psdDrLUkVr-_oDhu_UE7OrMrn9xCyYvjsvyi-9NtzX3nc_ekICpDJGYTCjjdinnJn12nbCFy5U6j_tT_tgLwMXHGcEmadQK1hyFpsvfodxLh9SqO3nlIfiMe-K9Oc0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">CloudNote</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors py-space-sm text-primary font-semibold" data-path="notes-workspace" href="#">Workspace</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-space-sm" data-path="shared-notes" href="#">Shared</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-space-sm" data-path="knowledge-graph" href="#">Graph View</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-space-sm" data-path="templates" href="#">Templates</a></nav></div><div class="flex items-center gap-space-md"><button aria-label="Search documents" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button><button aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary"></span></button><div class="h-5 w-px bg-outline-variant/40 mx-space-xs"></div><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant/30" src="https://lh3.googleusercontent.com/aida/ALJJyrD0Ohyqc9aRGuqcv8uXl_dCELngkzsSS2lj_6vxSRvVs9fz9utE_oeKDy4obURGwoyg0It9VtzHwObtL_cBqPNmrIg_6YuMY_25dIUVt4gsEUsYbHFf0YswzWjuSrho3_8y25sNyhIn6ycApSn2rHWfHHM-7V5rPJqlUcjxAjUTxlp_Pm1mD-pLb4QbPkqh4SKmuAAK41uHiXGsQjUBfRprElMvWtS9Q0bvoendYRurgvUUmA"></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-lowest border-r border-outline-variant/30 z-40 flex flex-col justify-between py-space-lg overflow-y-auto"><div class="flex flex-col gap-space-lg px-space-md"><div class="px-space-sm"><div class="flex items-center justify-between text-on-surface-variant mb-space-sm"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Notebooks</span><button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined text-[16px]">add</span></button></div><nav class="space-y-1" data-active-classes="bg-surface-container text-primary font-semibold"><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-surface-container text-primary font-semibold" data-path="notes-workspace" href="#"><span class="material-symbols-outlined text-[18px]">description</span>All Notes</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="quick-memos" href="#"><span class="material-symbols-outlined text-[18px]">bolt</span>Quick Memos</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="shared-notes" href="#"><span class="material-symbols-outlined text-[18px]">group</span>Shared Team</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="starred-items" href="#"><span class="material-symbols-outlined text-[18px]">star</span>Starred</a></nav></div><div class="px-space-sm pt-space-md border-t border-outline-variant/20"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary block px-space-sm mb-space-sm">Tags &amp; Folders</span><nav class="space-y-1" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="knowledge-graph" href="#"><span class="material-symbols-outlined text-[18px]">hub</span>Knowledge Graph</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="templates" href="#"><span class="material-symbols-outlined text-[18px]">category</span>Templates</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="archive" href="#"><span class="material-symbols-outlined text-[18px]">archive</span>Archive</a></nav></div></div><div class="px-space-md pt-space-md border-t border-outline-variant/20"><nav class="space-y-1" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span>Settings</a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="trash" href="#"><span class="material-symbols-outlined text-[18px]">delete</span>Trash</a></nav></div></aside><div class="pl-64"><main class="relative pt-16 min-h-[1024px] bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen"><div class="flex flex-col w-full h-[calc(1024px-4rem)] p-margin-desktop overflow-hidden" data-stitch-vh="h-[calc(1024px-4rem)]===h-[calc(100vh-4rem)]">
+<!-- Main 30/70 Two-Column Workspace -->
+<div class="grid grid-cols-12 gap-gutter-desktop h-full min-h-0">
+<!-- LEFT PANEL: Note List (30% approx -> 4 cols on 12-col grid) -->
+<section class="col-span-12 lg:col-span-4 flex flex-col h-full bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Panel Header -->
+<div class="p-space-lg flex items-center justify-between gap-space-sm bg-surface-container-lowest">
+<div class="flex items-center gap-space-xs">
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">내 노트</h1>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded-full bg-surface-container-high text-secondary font-semibold">24개</span>
+</div>
+<button class="flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-sm active:scale-95" id="openModalBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>새 노트</span>
+</button>
+</div>
+<!-- Search & Filters -->
+<div class="px-space-lg pb-space-md space-y-space-md bg-surface-container-lowest">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px] pointer-events-none">search</span>
+<input class="w-full pl-9 pr-space-md py-2 text-body-sm font-body-sm bg-surface-container-low text-on-surface rounded-lg placeholder-outline focus:outline-none focus:bg-surface-container focus:ring-2 focus:ring-primary/20 transition-all" placeholder="노트 검색 또는 태그 검색..." type="text">
+<span class="absolute right-2.5 px-1.5 py-0.5 text-[10px] font-code-md text-secondary bg-surface-container-highest rounded">⌘K</span>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar text-label-sm font-label-sm">
+<button class="px-3 py-1 rounded-full bg-primary text-on-primary font-medium shrink-0 shadow-sm" type="button">전체</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors shrink-0" type="button">업무</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors shrink-0" type="button">아이디어</button>
+<button class="px-3 py-1 rounded-full bg-surface-container text-secondary hover:text-on-surface hover:bg-surface-container-high transition-colors shrink-0" type="button">개인</button>
+</div>
+</div>
+<!-- Scrollable Note List -->
+<div class="flex-1 overflow-y-auto px-space-md pb-space-lg space-y-2">
+<!-- Item 1 (Active/Selected) -->
+<article class="relative p-space-md rounded-lg bg-surface-container cursor-pointer transition-all shadow-sm">
+<div class="absolute left-0 top-2 bottom-2 w-1 bg-primary rounded-r-full"></div>
+<div class="flex items-start justify-between gap-space-xs pl-2">
+<h2 class="font-label-md text-label-md font-bold text-on-surface line-clamp-1">2025 제품 로드맵 및 AI 도입 전략</h2>
+<span class="font-label-sm text-[11px] text-primary font-semibold shrink-0">10분 전</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1 pl-2">
+            Q4 핵심 목표 및 클라우드 AI 자동 요약 파이프라인 구축 안건, 협업 워크스페이스 실시간 동기화 아키텍처 점검.
+          </p>
+<div class="flex items-center gap-1.5 mt-2.5 pl-2">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-primary-fixed text-on-primary-fixed">#기획</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-tertiary-fixed text-on-tertiary-fixed">#AI</span>
+<span class="ml-auto font-code-md text-[11px] text-secondary">2025.10.31</span>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="p-space-md rounded-lg bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-xs">
+<h2 class="font-label-md text-label-md font-semibold text-on-surface line-clamp-1">고객 인터뷰 피드백 정리</h2>
+<span class="font-label-sm text-[11px] text-secondary shrink-0">2일 전</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+            초기 온보딩 단계에서 템플릿 탐색 편의성 증대 필요. 단축키 가이드 모달 팝업 추가 제안 및 피드백 정리.
+          </p>
+<div class="flex items-center gap-1.5 mt-2.5">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-surface-container text-secondary">#UX</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-surface-container text-secondary">#인터뷰</span>
+<span class="ml-auto font-code-md text-[11px] text-secondary">2025.10.29</span>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="p-space-md rounded-lg bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-xs">
+<h2 class="font-label-md text-label-md font-semibold text-on-surface line-clamp-1">주간 디자인 시스템 회의록</h2>
+<span class="font-label-sm text-[11px] text-secondary shrink-0">4일 전</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+            토큰 컬러 시스템 개편 및 다크모드 대응 건. 테마 변수 매핑 테이블 규격화 및 피그마 라이브러리 싱크.
+          </p>
+<div class="flex items-center gap-1.5 mt-2.5">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-surface-container text-secondary">#디자인</span>
+<span class="ml-auto font-code-md text-[11px] text-secondary">2025.10.27</span>
+</div>
+</article>
+<!-- Item 4 -->
+<article class="p-space-md rounded-lg bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-xs">
+<h2 class="font-label-md text-label-md font-semibold text-on-surface line-clamp-1">클라우드 인프라 비용 절감 아이디어</h2>
+<span class="font-label-sm text-[11px] text-secondary shrink-0">6일 전</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+            AWS S3 수명주기 규칙 설정 및 캐싱 최적화 방안. 콜드 스토리지 이전 및 쿼리 캐시 활용율 40% 목표.
+          </p>
+<div class="flex items-center gap-1.5 mt-2.5">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-surface-container text-secondary">#인프라</span>
+<span class="ml-auto font-code-md text-[11px] text-secondary">2025.10.25</span>
+</div>
+</article>
+<!-- Item 5 -->
+<article class="p-space-md rounded-lg bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-start justify-between gap-space-xs">
+<h2 class="font-label-md text-label-md font-semibold text-on-surface line-clamp-1">Q4 신규 입사자 온보딩 체크리스트</h2>
+<span class="font-label-sm text-[11px] text-secondary shrink-0">10.20</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-1">
+            개발 환경 셋업, 깃허브 권한 부여, 멘토링 매칭 및 사내 위키 필수 가이드 문서 링크 집합.
+          </p>
+<div class="flex items-center gap-1.5 mt-2.5">
+<span class="px-2 py-0.5 rounded text-[11px] font-label-sm font-medium bg-surface-container text-secondary">#피플팀</span>
+<span class="ml-auto font-code-md text-[11px] text-secondary">2025.10.20</span>
+</div>
+</article>
+</div>
+</section>
+<!-- RIGHT PANEL: Note Detail / Editor (70% approx -> 8 cols on 12-col grid) -->
+<main class="col-span-12 lg:col-span-8 flex flex-col h-full bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<!-- Note Toolbar -->
+<div class="h-14 px-space-xl flex items-center justify-between gap-space-md bg-surface-container-lowest shrink-0">
+<div class="flex items-center gap-space-xs">
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" title="이전 노트" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" title="다음 노트" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<div class="h-4 w-px bg-surface-container-high mx-1"></div>
+<span class="flex items-center gap-1 text-[12px] font-label-sm text-primary bg-primary-fixed/50 px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+            클라우드 동기화 완료
+          </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">auto_awesome</span>
+<span>AI 요약</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-container hover:text-primary transition-colors" title="즐겨찾기" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" title="공유하기" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button class="p-1.5 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" title="추가 옵션" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Document Content Area (Max 760px optimized reading width) -->
+<div class="flex-1 overflow-y-auto px-space-xl py-space-xl">
+<div class="max-w-[760px] mx-auto space-y-space-xl">
+<!-- Note Metadata Header -->
+<div class="space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-md bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">#기획</span>
+<span class="px-2 py-0.5 rounded-md bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">#AI</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">#로드맵</span>
+<button class="text-secondary hover:text-primary transition-colors flex items-center p-0.5" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+</button>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-bold tracking-tight">
+              2025 제품 로드맵 및 AI 도입 전략
+            </h1>
+<div class="flex items-center gap-3 font-body-sm text-body-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                2025년 10월 31일 오후 2:15 작성
+              </span>
+<span>•</span>
+<span class="text-on-surface-variant font-medium">최종 수정 10분 전 (박준형 수석)</span>
+</div>
+</div>
+<!-- AI Summary Highlight Box -->
+<div class="p-space-lg rounded-xl bg-surface-container-low shadow-sm space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">auto_awesome</span>
+<span class="font-label-md text-label-md font-bold text-primary">CloudNote AI 핵심 3줄 요약</span>
+</div>
+<span class="font-code-md text-[11px] text-secondary">모델: GPT-4o Enterprise</span>
+</div>
+<ul class="space-y-1.5 pt-1 pl-1 text-body-md font-body-md text-on-surface leading-relaxed">
+<li class="flex items-start gap-2">
+<span class="font-semibold text-primary">1.</span>
+<span><strong>Q4 내 AI 자동 메모 분류 출시:</strong> 사용자 입력 시 실시간으로 관련 태그와 상위 폴더를 자동 제안.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="font-semibold text-primary">2.</span>
+<span><strong>주간 활성 사용자(WAU) 30% 증대 목표:</strong> 템플릿 마켓플레이스 및 팀 위키 협업 기능 중심의 바이럴 루프 설계.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="font-semibold text-primary">3.</span>
+<span><strong>협업 워크스페이스 베타 런칭:</strong> 동시 편집 충돌 방지 CRDT 엔진 도입 및 세부 권한 제어 적용.</span>
+</li>
+</ul>
+</div>
+<!-- Note Body: Markdown Style -->
+<div class="space-y-space-lg text-on-surface">
+<!-- Section 1 -->
+<div class="space-y-2">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">1. 개요 및 배경</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                디지털 워크스페이스 시장에서의 경쟁력을 강화하기 위해 단순 텍스트 에디터를 넘어 <strong>지능형 지식 허브</strong>로 진화합니다. 본 문서는 AI 기반 인라인 어시스턴트 도입과 엔터프라이즈급 실시간 협업 기반을 마련하기 위한 마일스톤을 정의합니다.
+              </p>
+</div>
+<!-- Rich Visual Metric Card Grid -->
+<div class="grid grid-cols-3 gap-space-md py-space-xs">
+<div class="p-space-md rounded-lg bg-surface-container shadow-sm space-y-1">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">목표 WAU 성장률</div>
+<div class="font-headline-lg text-headline-lg font-bold text-primary">+34.8%</div>
+<div class="text-[12px] text-on-surface-variant">이전 분기 대비 가파른 견인</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container shadow-sm space-y-1">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">AI 기능 도입율</div>
+<div class="font-headline-lg text-headline-lg font-bold text-tertiary">78.2%</div>
+<div class="text-[12px] text-on-surface-variant">베타 테스터 420명 대상</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container shadow-sm space-y-1">
+<div class="font-label-sm text-label-sm text-secondary font-semibold uppercase">동기화 지연시간</div>
+<div class="font-headline-lg text-headline-lg font-bold text-on-surface">42ms</div>
+<div class="text-[12px] text-on-surface-variant">CRDT P99 레이턴시 통과</div>
+</div>
+</div>
+<!-- Section 2: Checklist -->
+<div class="space-y-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">2. 마일스톤 핵심 실행 과제</h2>
+<div class="space-y-2">
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary cursor-pointer" type="checkbox">
+<span class="font-body-md text-body-md line-through text-secondary">AI 요약 파이프라인 프롬프트 최적화 및 벤치마크 테스트</span>
+<span class="ml-auto font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container-high text-secondary">완료</span>
+</label>
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary cursor-pointer" type="checkbox">
+<span class="font-body-md text-body-md line-through text-secondary">B2B 멀티 테넌시 권한 분리 아키텍처 설계</span>
+<span class="ml-auto font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container-high text-secondary">완료</span>
+</label>
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary cursor-pointer" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface font-medium">노트 간 양방향 백링크(Backlink) 및 지식 그래프 렌더링 최적화</span>
+<span class="ml-auto font-label-sm text-[11px] px-2 py-0.5 rounded bg-primary-fixed text-primary font-semibold">진행중</span>
+</label>
+<label class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary/20 accent-primary cursor-pointer" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface font-medium">노션 및 마크다운 일괄 내보내기/가져오기 도구 구현</span>
+<span class="ml-auto font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container text-secondary">예정</span>
+</label>
+</div>
+</div>
+<!-- Section 3: Data Table -->
+<div class="space-y-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">3. 분기별 롤아웃 일정표</h2>
+<div class="overflow-x-auto rounded-lg shadow-sm bg-surface-container-low">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container text-secondary font-label-sm text-label-sm uppercase">
+<tr>
+<th class="py-2.5 px-4 font-semibold">단계</th>
+<th class="py-2.5 px-4 font-semibold">주요 피처</th>
+<th class="py-2.5 px-4 font-semibold">담당 팀</th>
+<th class="py-2.5 px-4 font-semibold">완료 목표일</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface">
+<tr class="hover:bg-surface-container/50">
+<td class="py-2.5 px-4 font-semibold text-primary">Phase 1</td>
+<td class="py-2.5 px-4">AI 스마트 요약 및 인라인 교정</td>
+<td class="py-2.5 px-4 text-on-surface-variant">AI Core Lab</td>
+<td class="py-2.5 px-4 font-code-md text-secondary">2025.11.15</td>
+</tr>
+<tr class="bg-surface-container-lowest hover:bg-surface-container/50">
+<td class="py-2.5 px-4 font-semibold text-primary">Phase 2</td>
+<td class="py-2.5 px-4">양방향 지식 그래프 및 마인드맵 뷰</td>
+<td class="py-2.5 px-4 text-on-surface-variant">Frontend Guild</td>
+<td class="py-2.5 px-4 font-code-md text-secondary">2025.12.01</td>
+</tr>
+<tr class="hover:bg-surface-container/50">
+<td class="py-2.5 px-4 font-semibold text-primary">Phase 3</td>
+<td class="py-2.5 px-4">실시간 멀티 커서 및 버전 히스토리 복원</td>
+<td class="py-2.5 px-4 text-on-surface-variant">Platform Team</td>
+<td class="py-2.5 px-4 font-code-md text-secondary">2025.12.20</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- In-line Callout -->
+<div class="p-space-md rounded-lg bg-surface-container-high flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">info</span>
+<div class="space-y-1">
+<p class="font-label-md text-label-md font-bold text-on-surface">다음 검토 미팅 일정 안내</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                  2025년 11월 4일(화) 오전 10:30 전략 기획실 &amp; CPO 주재 온/오프라인 하이브리드 미팅으로 최종 컨펌 예정입니다.
+                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- NEW NOTE MODAL (Clean popup overlay dialog) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-on-surface/40 backdrop-blur-sm transition-opacity duration-200" id="newNoteModal">
+<div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden flex flex-col transition-transform transform scale-100 animate-in fade-in zoom-in-95 duration-150">
+<!-- Modal Header -->
+<div class="px-space-xl py-space-lg flex items-center justify-between bg-surface-container-lowest">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">post_add</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">새 노트 작성</h3>
+</div>
+<button class="p-1 rounded-lg text-secondary hover:bg-surface-container hover:text-on-surface transition-colors" id="closeModalBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-space-xl space-y-space-lg">
+<!-- Title Input -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider" for="noteTitle">제목</label>
+<input class="w-full px-3.5 py-2.5 font-headline-sm text-headline-sm text-on-surface placeholder:text-outline bg-surface-container-low rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container transition-all" id="noteTitle" placeholder="제목을 입력하세요..." type="text">
+</div>
+<!-- Category & Tags Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Folder Dropdown -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">카테고리 / 폴더</label>
+<div class="relative">
+<select class="w-full appearance-none px-3.5 py-2 text-body-md font-body-md text-on-surface bg-surface-container-low rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 cursor-pointer">
+<option selected>💼 업무 프로젝트 (Work Projects)</option>
+<option>💡 아이디어 &amp; 브레인스토밍</option>
+<option>👤 개인 아카이브 &amp; 독서</option>
+<option>📂 공통 리소스 &amp; 위키</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-secondary pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Tags Input -->
+<div class="space-y-1.5">
+<label class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">태그</label>
+<div class="flex items-center px-3.5 py-2 bg-surface-container-low rounded-lg focus-within:ring-2 focus-within:ring-primary/20">
+<span class="text-primary font-bold mr-1 text-[13px]">#</span>
+<input class="w-full bg-transparent text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none" placeholder="태그 추가 (쉼표로 구분)" type="text">
+</div>
+</div>
+</div>
+<!-- Editor Area -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">내용</label>
+<span class="text-[11px] font-label-sm text-secondary">마크다운 문법 지원</span>
+</div>
+<div class="relative rounded-lg bg-surface-container-low focus-within:ring-2 focus-within:ring-primary/20 overflow-hidden">
+<textarea class="w-full p-3.5 bg-transparent text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none resize-none leading-relaxed" placeholder="자유롭게 생각을 적거나 &#39;/&#39;를 눌러 템플릿을 불러오세요..." rows="6"></textarea>
+<!-- Quick Toolstrip inside textarea -->
+<div class="px-3 py-2 bg-surface-container/60 flex items-center justify-between text-secondary">
+<div class="flex items-center gap-2">
+<button class="hover:text-on-surface p-1 rounded" title="굵게" type="button"><span class="material-symbols-outlined text-[16px]">format_bold</span></button>
+<button class="hover:text-on-surface p-1 rounded" title="기울임" type="button"><span class="material-symbols-outlined text-[16px]">format_italic</span></button>
+<button class="hover:text-on-surface p-1 rounded" title="목록" type="button"><span class="material-symbols-outlined text-[16px]">format_list_bulleted</span></button>
+<button class="hover:text-on-surface p-1 rounded" title="체크리스트" type="button"><span class="material-symbols-outlined text-[16px]">check_box</span></button>
+<button class="hover:text-on-surface p-1 rounded" title="코드 블록" type="button"><span class="material-symbols-outlined text-[16px]">code</span></button>
+</div>
+<span class="font-code-md text-[11px] text-secondary">0 자</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-space-xl py-space-md bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest text-secondary font-label-md text-label-md font-medium hover:bg-surface-container hover:text-on-surface transition-all shadow-sm" id="cancelModalBtn" type="button">
+          취소
+        </button>
+<button class="px-5 py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-all shadow-sm active:scale-95 flex items-center gap-1.5" id="saveNoteBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>저장하기</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const modal = document.getElementById('newNoteModal');
+    const openBtn = document.getElementById('openModalBtn');
+    const closeBtn = document.getElementById('closeModalBtn');
+    const cancelBtn = document.getElementById('cancelModalBtn');
+    const saveBtn = document.getElementById('saveNoteBtn');
+
+    function openModal() {
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        const titleInput = document.getElementById('noteTitle');
+        if (titleInput) {
+          setTimeout(() => titleInput.focus(), 50);
+        }
+      }
+    }
+
+    function closeModal() {
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+    if (saveBtn) {
+      saveBtn.addEventListener('click', function() {
+        closeModal();
+      });
+    }
+
+    // Backdrop click close
+    if (modal) {
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          closeModal();
+        }
+      });
+    }
+
+    // Keyboard shortcut ESC to close, Cmd+N to open
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+        closeModal();
+      }
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'n') {
+        e.preventDefault();
+        openModal();
+      }
+    });
+  })();
+</script></main></div></body></html>

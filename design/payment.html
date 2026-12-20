@@ -1,0 +1,492 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-highest": "#d3e4fe", "on-tertiary-fixed-variant": "#004b73", "primary-container": "#2563eb", "inverse-primary": "#b4c5ff", "on-surface": "#0b1c30", "on-secondary-fixed": "#131b2e", "on-background": "#0b1c30", "surface-dim": "#cbdbf5", "tertiary-fixed": "#cce5ff", "on-primary-fixed-variant": "#003ea8", "surface-container-lowest": "#ffffff", "surface-container-low": "#eff4ff", "primary-fixed-dim": "#b4c5ff", "outline-variant": "#c3c6d7", "on-primary": "#ffffff", "on-secondary-container": "#5c647a", "on-tertiary-container": "#e7f2ff", "on-tertiary-fixed": "#001d31", "on-error": "#ffffff", "on-secondary": "#ffffff", "primary-fixed": "#dbe1ff", "on-primary-container": "#eeefff", "primary": "#004ac6", "surface-container": "#e5eeff", "on-tertiary": "#ffffff", "surface": "#f8f9ff", "tertiary-container": "#0073ae", "surface-tint": "#0053db", "tertiary-fixed-dim": "#93ccff", "background": "#f8f9ff", "secondary-container": "#dae2fd", "surface-container-high": "#dce9ff", "on-primary-fixed": "#00174b", "error-container": "#ffdad6", "secondary-fixed": "#dae2fd", "on-error-container": "#93000a", "on-surface-variant": "#434655", "outline": "#737686", "error": "#ba1a1a", "secondary-fixed-dim": "#bec6e0", "inverse-surface": "#213145", "secondary": "#565e74", "surface-bright": "#f8f9ff", "inverse-on-surface": "#eaf1ff", "tertiary": "#005a89", "on-secondary-fixed-variant": "#3f465c", "surface-variant": "#d3e4fe" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "0.75rem", "space-xs": "0.25rem", "space-lg": "1rem", "space-sm": "0.5rem", "margin-tablet": "1.5rem", "space-2xl": "2.5rem", "margin": "1rem", "gutter": "1rem", "margin-desktop": "2rem", "space-xl": "1.5rem", "gutter-desktop": "1.5rem" }, fontFamily: { "headline-xl": ["Inter"], "body-sm": ["Inter"], "code-md": ["JetBrains Mono"], "headline-md": ["Inter"], "body-lg": ["Inter"], "headline-lg": ["Inter"], "headline-lg-mobile": ["Inter"], "headline-sm": ["Inter"], "label-md": ["Inter"], "headline-xl-mobile": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"] }, fontSize: { "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "400" }], "code-md": ["13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }] } } } }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 max-w-7xl mx-auto px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-xl"><div class="flex items-center gap-space-md"><img alt="CloudNote Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDM37DHGIDcUTeq0wz_XCRnij9Nu_TdIV_iDCKDRCHnDcg_3-TefoBoGmJ-Jh8AtYIACb-a-eV7mSNXOYErJj34tpKi_0GbLt0mxx-FIsEI3psdDrLUkVr-_oDhu_UE7OrMrn9xCyYvjsvyi-9NtzX3nc_ekICpDJGYTCjjdinnJn12nbCFy5U6j_tT_tgLwMXHGcEmadQK1hyFpsvfodxLh9SqO3nlIfiMe-K9Oc0"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">CloudNote</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Product</a><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="pricing-plans" href="#">Pricing</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="changelog" href="#">Changelog</a></nav></div><div class="flex items-center gap-space-md"><button aria-label="Notifications" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant/30" src="https://lh3.googleusercontent.com/aida/ALJJyrD0Ohyqc9aRGuqcv8uXl_dCELngkzsSS2lj_6vxSRvVs9fz9utE_oeKDy4obURGwoyg0It9VtzHwObtL_cBqPNmrIg_6YuMY_25dIUVt4gsEUsYbHFf0YswzWjuSrho3_8y25sNyhIn6ycApSn2rHWfHHM-7V5rPJqlUcjxAjUTxlp_Pm1mD-pLb4QbPkqh4SKmuAAK41uHiXGsQjUBfRprElMvWtS9Q0bvoendYRurgvUUmA"></div></div></header><main class="w-full pt-16 min-h-[1024px] bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle ambient decorative glow behind plan section -->
+<div class="relative w-full max-w-7xl mx-auto px-margin md:px-margin-desktop py-space-xl overflow-hidden">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-gradient-to-b from-primary-container/10 via-surface-container-high/40 to-transparent blur-3xl pointer-events-none -z-10 rounded-full"></div>
+<!-- Header Section -->
+<div class="flex flex-col items-center text-center max-w-3xl mx-auto mt-4 mb-space-2xl">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container-high text-primary font-label-md text-label-md mb-space-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+<span>신뢰할 수 있는 투명한 구독 정책</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-space-sm">
+        구독 플랜 선택
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        업무와 학습 효율을 극대화하는 스마트한 요금제를 선택하세요. 언제든 변경 및 취소할 수 있습니다.
+      </p>
+<!-- Billing Cycle Toggle Switch -->
+<div class="mt-space-xl p-1 bg-surface-container rounded-xl flex items-center shadow-inner" id="billing-cycle-container">
+<button class="px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 bg-surface-container-lowest text-primary font-semibold shadow-sm" id="billing-monthly" type="button">
+          월간 결제
+        </button>
+<button class="px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface flex items-center gap-space-xs" id="billing-annual" type="button">
+<span>연간 결제</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm tracking-wide">2개월 무료</span>
+</button>
+</div>
+</div>
+<!-- 3 Plan Selection Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-desktop items-stretch mb-space-2xl">
+<!-- Free Plan Card -->
+<div class="plan-card flex flex-col justify-between bg-surface-container-lowest rounded-xl p-space-xl shadow-sm transition-all hover:shadow-md cursor-pointer" data-plan="free">
+<div>
+<div class="flex justify-between items-center mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Starter</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Free 플랜</h3>
+</div>
+<span class="material-symbols-outlined text-secondary text-2xl">spa</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">개인적인 간단한 메모 및 일상 아이디어 정리용</p>
+<div class="mb-space-xl flex items-baseline gap-1">
+<span class="font-headline-xl text-headline-xl text-on-surface">₩0</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 월</span>
+</div>
+<div class="space-y-space-md mb-space-xl">
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>기본 메모 최대 50개 생성</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>1GB 클라우드 기본 스토리지</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-outline">
+<span class="material-symbols-outlined text-outline text-[18px]">remove</span>
+<span class="text-on-surface-variant line-through">AI 요약 엔진 비활성</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-outline">
+<span class="material-symbols-outlined text-outline text-[18px]">remove</span>
+<span class="text-on-surface-variant line-through">양방향 문서 하이퍼링크</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface-variant cursor-not-allowed text-center" disabled type="button">
+          현재 이용 중
+        </button>
+</div>
+<!-- Pro Plan Card (Featured) -->
+<div class="plan-card relative flex flex-col justify-between bg-surface-container-low rounded-xl p-space-xl shadow-lg ring-2 ring-primary-container transition-all cursor-pointer transform hover:-translate-y-1" data-plan="pro">
+<!-- Recommended Badge -->
+<div class="absolute -top-3.5 right-6 px-3 py-1 bg-primary text-on-primary rounded-full font-label-sm text-label-sm shadow-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+<span>BEST / 추천 플랜</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Professional</span>
+<h3 class="font-headline-md text-headline-md text-on-surface flex items-center gap-2">
+                Pro 플랜
+                <span class="px-2 py-0.5 rounded-md bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">인기</span>
+</h3>
+</div>
+<div class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">생산성을 두 배로 높이는 AI와 심층 지식 그래프 도구</p>
+<div class="mb-space-xl flex items-baseline gap-1">
+<span class="font-headline-xl text-headline-xl text-primary font-bold" id="pro-price-display">9,900원</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="pro-unit-display">/ 월</span>
+</div>
+<div class="space-y-space-md mb-space-xl">
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+<span>무제한 메모 및 프로젝트 생성</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+<span>100GB 초고속 클라우드 저장공간</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+<span>무제한 AI 자동 요약 및 문서 질의</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+<span>양방향 하이퍼링크 및 지식 그래프 맵</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>실시간 클라우드 동기화 &amp; 버전 기록 (30일)</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm hover:bg-primary transition-colors flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[18px]">radio_button_checked</span>
+<span>선택됨 (Checked)</span>
+</button>
+</div>
+<!-- Enterprise Plan Card -->
+<div class="plan-card flex flex-col justify-between bg-surface-container-lowest rounded-xl p-space-xl shadow-sm transition-all hover:shadow-md cursor-pointer" data-plan="enterprise">
+<div>
+<div class="flex justify-between items-center mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Scale &amp; Security</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Enterprise 플랜</h3>
+</div>
+<span class="material-symbols-outlined text-secondary text-2xl">apartment</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">대규모 조직 협업 및 엔터프라이즈 보안 거버넌스</p>
+<div class="mb-space-xl flex items-baseline gap-1">
+<span class="font-headline-xl text-headline-xl text-on-surface" id="enterprise-price-display">29,900원</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 사용자당 월</span>
+</div>
+<div class="space-y-space-md mb-space-xl">
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>Pro 플랜의 모든 기능 포함</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>무제한 엔터프라이즈 스토리지</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>팀 공유 워크스페이스 &amp; 세부 권한 제어</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>전담 어카운트 매니저 및 99.9% SLA 지원</span>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span>SSO/SAML 통합 및 보안 감사 로그</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-colors text-center font-medium" type="button">
+          선택하기
+        </button>
+</div>
+</div>
+<!-- Active Checkout Section (Integrated for Pro Plan) -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-md p-space-xl lg:p-space-2xl transition-all" id="checkout-panel">
+<div class="flex items-center justify-between pb-space-lg mb-space-xl border-b border-surface-container">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-8 h-8 rounded-full bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">안전한 결제 진행</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">선택하신 Pro 플랜의 구독 결제 정보를 입력해주세요.</p>
+</div>
+</div>
+<div class="hidden sm:flex items-center gap-1 px-3 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>256-bit SSL 암호화</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop">
+<!-- Left: Payment Method Selection -->
+<div class="lg:col-span-7 flex flex-col gap-space-xl">
+<div>
+<label class="block font-label-md text-label-md font-semibold text-on-surface mb-space-sm">
+              결제 수단 선택 (Payment Method)
+            </label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm">
+<!-- Option 1: Credit/Debit Card -->
+<label class="payment-method-card relative flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all ring-2 ring-primary-container" data-method="card">
+<input checked class="sr-only" name="payment_method" type="radio" value="card">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-primary text-xl">credit_card</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">신용/체크카드</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">국내외 카드사</span>
+<div class="absolute top-1.5 right-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+</div>
+</label>
+<!-- Option 2: KakaoPay -->
+<label class="payment-method-card relative flex flex-col items-center justify-center p-3 rounded-lg bg-surface cursor-pointer hover:bg-surface-container transition-all" data-method="kakao">
+<input class="sr-only" name="payment_method" type="radio" value="kakao">
+<div class="w-6 h-6 rounded bg-[#FEE500] text-[#191919] flex items-center justify-center font-bold text-xs mb-1 shadow-xs">
+                  pay
+                </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">카카오페이</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">원클릭 간편결제</span>
+</label>
+<!-- Option 3: NaverPay -->
+<label class="payment-method-card relative flex flex-col items-center justify-center p-3 rounded-lg bg-surface cursor-pointer hover:bg-surface-container transition-all" data-method="naver">
+<input class="sr-only" name="payment_method" type="radio" value="naver">
+<div class="w-6 h-6 rounded bg-[#03C75A] text-white flex items-center justify-center font-black text-xs mb-1 shadow-xs">
+                  N
+                </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">네이버페이</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">포인트 적립</span>
+</label>
+<!-- Option 4: TossPay -->
+<label class="payment-method-card relative flex flex-col items-center justify-center p-3 rounded-lg bg-surface cursor-pointer hover:bg-surface-container transition-all" data-method="toss">
+<input class="sr-only" name="payment_method" type="radio" value="toss">
+<div class="w-6 h-6 rounded bg-[#0064FF] text-white flex items-center justify-center font-bold text-xs mb-1 shadow-xs">
+                  T
+                </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">토스페이</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">빠른 자동결제</span>
+</label>
+</div>
+</div>
+<!-- Card Form Container -->
+<div class="bg-surface p-space-lg rounded-xl flex flex-col gap-space-md" id="card-input-section">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">카드 번호</label>
+<div class="relative">
+<input class="w-full h-10 px-3 pr-10 rounded-lg bg-surface-container-lowest font-code-md text-code-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container shadow-sm placeholder:text-outline" id="input-card-number" maxlength="19" placeholder="0000 - 0000 - 0000 - 0000" type="text" value="5361 8200 1928 4712">
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant text-[20px]">credit_card</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">유효기간</label>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest font-code-md text-code-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container shadow-sm placeholder:text-outline" id="input-card-expiry" maxlength="5" placeholder="MM / YY" type="text" value="09/28">
+</div>
+<div>
+<div class="flex items-center justify-between mb-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant">CVC / CVV</label>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5 cursor-pointer">
+<span class="material-symbols-outlined text-[14px]">help</span>
+                    뒷면 3자리
+                  </span>
+</div>
+<input class="w-full h-10 px-3 rounded-lg bg-surface-container-lowest font-code-md text-code-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container shadow-sm placeholder:text-outline" id="input-card-cvc" maxlength="3" placeholder="***" type="password" value="842">
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary-container cursor-pointer" id="save-card-info" type="checkbox">
+<label class="font-body-sm text-body-sm text-on-surface-variant cursor-pointer select-none" for="save-card-info">다음 정기 결제를 위해 결제 정보 안전하게 저장</label>
+</div>
+</div>
+<!-- Alternative Easy Pay Message (Hidden by default) -->
+<div class="hidden bg-surface p-space-lg rounded-xl text-center flex-col items-center justify-center py-8" id="easypay-message-section">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">qr_code_scanner</span>
+<p class="font-headline-sm text-headline-sm text-on-surface mb-1" id="easypay-vendor-name">간편결제 대기 중</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">결제하기 버튼을 누르면 해당 결제사 인증창으로 이동합니다.</p>
+</div>
+</div>
+<!-- Right: Order Summary Card -->
+<div class="lg:col-span-5 flex flex-col justify-between bg-surface-container-low rounded-xl p-space-xl shadow-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-md flex items-center justify-between">
+<span>주문 요약 (Order Summary)</span>
+<span class="px-2 py-0.5 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant font-normal">정기 구독</span>
+</h3>
+<!-- Order Details Spec -->
+<div class="space-y-space-sm py-space-md border-y border-surface-container mb-space-lg">
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-on-surface-variant">선택 플랜</span>
+<span class="font-semibold text-on-surface">CloudNote Pro 플랜</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-on-surface-variant">결제 주기</span>
+<span class="font-medium text-on-surface" id="summary-cycle-label">월간 정기결제</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm pt-2">
+<span class="text-on-surface-variant">공급가액</span>
+<span class="font-code-md text-code-md text-on-surface" id="summary-subtotal">9,000원</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-on-surface-variant">부가세 (VAT 10%)</span>
+<span class="font-code-md text-code-md text-on-surface" id="summary-tax">900원</span>
+</div>
+</div>
+<!-- Total Price Display -->
+<div class="flex justify-between items-baseline mb-space-lg">
+<span class="font-label-md text-label-md text-on-surface font-semibold">최종 결제 금액</span>
+<div class="text-right">
+<span class="font-headline-lg text-headline-lg text-primary font-bold" id="summary-total">9,900원</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant mt-0.5" id="summary-renewal-info">다음 결제일: 2025년 5월 12일</span>
+</div>
+</div>
+<!-- Agreement Checkbox -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg mb-space-lg shadow-2xs">
+<label class="flex items-start gap-space-sm cursor-pointer select-none">
+<input checked class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-primary-container cursor-pointer" id="agree-terms" type="checkbox">
+<span class="font-body-sm text-body-sm text-on-surface">
+<span class="font-semibold text-primary">[필수]</span> 정기 결제 및 이용약관, 개인정보 제3자 제공에 동의합니다.
+                </span>
+</label>
+</div>
+</div>
+<!-- CTA & Safe Guarantee -->
+<div>
+<button class="w-full py-3.5 px-space-lg rounded-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm font-semibold shadow-md hover:bg-primary transition-all duration-150 flex items-center justify-center gap-space-sm" id="submit-checkout-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span id="btn-pay-text">9,900원 결제하기</span>
+</button>
+<!-- Refund & Cancellation Policy Notice -->
+<div class="mt-space-md space-y-1 text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-primary text-[14px]">verified_user</span>
+                결제일로부터 7일 이내 미사용 시 100% 전액 환불 보장
+              </p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                마이페이지에서 언제든 위약금 없이 즉시 해지 가능합니다.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Feature Highlights (Compact Trust Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-desktop mt-space-2xl pt-space-xl border-t border-surface-container text-left">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">sync</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">실시간 양방향 동기화</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">모바일, 태블릿, 데스크톱 어디서나 지연 없이 즉각적으로 문서가 동기화됩니다.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">지능형 지식 어시스턴트</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">축적된 메모 간의 연관 관계를 자동으로 찾아내어 입체적인 지식 그래프를 구성합니다.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-1">엔드투엔드 데이터 암호화</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">철저한 보안 규정을 준수하며 모든 문서는 개인 키 기반으로 안전하게 보호됩니다.</p>
+</div>
+</div>
+</div>
+</div>
+<script>
+    (function() {
+      // Elements
+      const monthlyBtn = document.getElementById('billing-monthly');
+      const annualBtn = document.getElementById('billing-annual');
+      const proPrice = document.getElementById('pro-price-display');
+      const entPrice = document.getElementById('enterprise-price-display');
+      const summaryCycleLabel = document.getElementById('summary-cycle-label');
+      const summarySubtotal = document.getElementById('summary-subtotal');
+      const summaryTax = document.getElementById('summary-tax');
+      const summaryTotal = document.getElementById('summary-total');
+      const summaryRenewal = document.getElementById('summary-renewal-info');
+      const btnPayText = document.getElementById('btn-pay-text');
+      const cardInputSection = document.getElementById('card-input-section');
+      const easypaySection = document.getElementById('easypay-message-section');
+      const easypayVendorName = document.getElementById('easypay-vendor-name');
+      const paymentCards = document.querySelectorAll('.payment-method-card');
+      const checkoutBtn = document.getElementById('submit-checkout-btn');
+      const agreeTerms = document.getElementById('agree-terms');
+
+      let isAnnual = false;
+
+      function updatePricing() {
+        if (isAnnual) {
+          monthlyBtn.className = "px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface";
+          annualBtn.className = "px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 bg-surface-container-lowest text-primary font-semibold shadow-sm flex items-center gap-space-xs";
+          
+          proPrice.textContent = "99,000원";
+          document.getElementById('pro-unit-display').textContent = "/ 연간 (2개월 무료)";
+          entPrice.textContent = "299,000원";
+          
+          summaryCycleLabel.textContent = "연간 정기결제 (17% 할인)";
+          summarySubtotal.textContent = "90,000원";
+          summaryTax.textContent = "9,000원";
+          summaryTotal.textContent = "99,000원";
+          summaryRenewal.textContent = "다음 결제일: 2026년 4월 12일";
+          btnPayText.textContent = "99,000원 결제하기";
+        } else {
+          annualBtn.className = "px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 text-on-surface-variant hover:text-on-surface flex items-center gap-space-xs";
+          monthlyBtn.className = "px-space-xl py-space-sm rounded-lg font-label-md text-label-md transition-all duration-200 bg-surface-container-lowest text-primary font-semibold shadow-sm";
+          
+          proPrice.textContent = "9,900원";
+          document.getElementById('pro-unit-display').textContent = "/ 월";
+          entPrice.textContent = "29,900원";
+          
+          summaryCycleLabel.textContent = "월간 정기결제";
+          summarySubtotal.textContent = "9,000원";
+          summaryTax.textContent = "900원";
+          summaryTotal.textContent = "9,900원";
+          summaryRenewal.textContent = "다음 결제일: 2025년 5월 12일";
+          btnPayText.textContent = "9,900원 결제하기";
+        }
+      }
+
+      monthlyBtn.addEventListener('click', function() {
+        if (!isAnnual) return;
+        isAnnual = false;
+        updatePricing();
+      });
+
+      annualBtn.addEventListener('click', function() {
+        if (isAnnual) return;
+        isAnnual = true;
+        updatePricing();
+      });
+
+      // Payment method selection handler
+      paymentCards.forEach(card => {
+        card.addEventListener('click', function() {
+          paymentCards.forEach(c => {
+            c.classList.remove('ring-2', 'ring-primary-container', 'bg-surface-container-low');
+            c.classList.add('bg-surface');
+            const checkIcon = c.querySelector('.absolute');
+            if (checkIcon) checkIcon.remove();
+          });
+
+          this.classList.remove('bg-surface');
+          this.classList.add('ring-2', 'ring-primary-container', 'bg-surface-container-low');
+
+          const iconSpan = document.createElement('div');
+          iconSpan.className = 'absolute top-1.5 right-1.5 text-primary';
+          iconSpan.innerHTML = '<span class="material-symbols-outlined text-[16px]">check_circle</span>';
+          this.appendChild(iconSpan);
+
+          const method = this.getAttribute('data-method');
+          if (method === 'card') {
+            cardInputSection.classList.remove('hidden');
+            easypaySection.classList.add('hidden');
+          } else {
+            cardInputSection.classList.add('hidden');
+            easypaySection.classList.remove('hidden');
+            easypaySection.classList.add('flex');
+            
+            const vendorMap = {
+              kakao: '카카오페이 간편결제',
+              naver: '네이버페이 포인트 결제',
+              toss: '토스페이 원클릭 결제'
+            };
+            easypayVendorName.textContent = vendorMap[method] || '간편결제 진행';
+          }
+        });
+      });
+
+      // Checkout Button feedback
+      checkoutBtn.addEventListener('click', function() {
+        if (!agreeTerms.checked) {
+          alert('정기 결제 및 이용약관에 동의해주세요.');
+          agreeTerms.focus();
+          return;
+        }
+
+        const originalText = btnPayText.textContent;
+        btnPayText.textContent = "안전 결제 처리 중...";
+        checkoutBtn.classList.add('opacity-80', 'pointer-events-none');
+
+        setTimeout(() => {
+          btnPayText.textContent = "결제 완료! 구독 활성화됨";
+          checkoutBtn.classList.remove('bg-primary-container');
+          checkoutBtn.classList.add('bg-emerald-600', 'text-white');
+          setTimeout(() => {
+            alert('CloudNote Pro 구독이 성공적으로 완료되었습니다! 지금부터 모든 프로 기능을 이용하실 수 있습니다.');
+            btnPayText.textContent = originalText;
+            checkoutBtn.classList.remove('opacity-80', 'pointer-events-none', 'bg-emerald-600', 'text-white');
+            checkoutBtn.classList.add('bg-primary-container');
+          }, 600);
+        }, 1200);
+      });
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/20 py-space-xl"><div class="max-w-7xl mx-auto px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 CloudNote Inc. Precision documentation for cross-functional teams.</p><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Service</a><a class="hover:text-on-surface transition-colors" href="#">System Status</a></div></div></footer></body></html>
